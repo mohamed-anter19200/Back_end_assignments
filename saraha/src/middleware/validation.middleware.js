@@ -7,7 +7,6 @@ import {AppError} from "../common/error/error.js";
 
 export function validationMiddleware(dto) {
     return (req, res, next) => {
-
        const { success, data, error}= z.safeParse(dto, req.body)
         if (!success) {
             const messageErrors = error.issues.map((issue) =>

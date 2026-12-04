@@ -15,3 +15,8 @@ export async function updateUser(userId, data) {
         {returnDocument:"after"}//means return doc after update
     )
 }
+
+
+export async function findUserById(userId) {
+    return await User.findOne({_id:userId});
+}
